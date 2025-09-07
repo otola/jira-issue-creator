@@ -1,0 +1,25 @@
+{
+  "name": "jira-ticket-creator",
+  "version": "1.0.0",
+  "description": "Custom Github action to create Jira issues",
+  "homepage": "https://github.com/otola/jira-issue-creator#readme",
+  "bugs": {
+    "url": "https://github.com/otola/jira-issue-creator-creator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otola/jira-issue-creator.git"
+  },
+  "license": "MIT",
+  "author": "Onur Tola",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build src/action.js -o dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "@vercel/ncc": "^0.38.3"
+  }
+}

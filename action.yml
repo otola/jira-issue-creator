@@ -1,0 +1,29 @@
+name: 'Jira Ticket Creator'
+description: 'Creates a jira ticket'
+author: 'Onur Tola'
+
+outputs:
+  ticket-id:
+    description: The jira ticket id which was been created.
+
+inputs:
+  json-request-block:
+    description: A multi line string block.
+    required: false
+  org-domain:
+    description: The organisation domain for your Jira account.
+    required: true
+  jira-token:
+    description: Your Jira token with sufficient access to create issues.
+    required: true
+  use-json-file:
+    description: Whether the action should the json request block from a file, use 'true' if intending to do so. 
+    required: false
+    default: 'false'
+  json-file-location:
+    description: The location of the json file.
+    required: false
+
+runs:
+  using: node24
+  main: dist/index.js
