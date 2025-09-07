@@ -1,5 +1,5 @@
-name: 'Jira Ticket Creator'
-description: 'Creates a jira ticket'
+name: 'Jira Issue Creator'
+description: 'Creates a jira Issue'
 author: 'Onur Tola'
 
 outputs:
