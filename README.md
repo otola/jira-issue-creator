@@ -25,7 +25,7 @@ jobs:
             json-request-block: SGVsbG8sIHdvcmxkIQo=
 ```
 
-#### This example provides the json request body data via by referencing a specific JSON file, in this example named requests.json which contains the payload body.
+#### This example provides the json request body data via by referencing a specific JSON file, in this example, the file named requests.json contains the payload body.
 ```yaml
 name: Example Workflow 2
 on:
